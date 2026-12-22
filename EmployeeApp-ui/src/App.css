@@ -1,0 +1,255 @@
+.directory-shell {
+  width: min(100% - 48px, 1040px);
+  margin: 0 auto;
+  padding: 66px 0 30px;
+  text-align: left;
+}
+
+.page-header {
+  padding: 0 0 34px;
+}
+
+.brand-mark {
+  display: grid;
+  width: 42px;
+  height: 42px;
+  margin-bottom: 30px;
+  place-items: center;
+  border-radius: 13px;
+  color: #fff;
+  background: linear-gradient(140deg, #287d72, #15584f);
+  box-shadow: 0 8px 18px rgb(21 88 79 / 18%);
+  font-size: 20px;
+  font-weight: 750;
+}
+
+.eyebrow {
+  color: #287d72;
+  font-size: 11px;
+  font-weight: 750;
+  letter-spacing: 1.8px;
+}
+
+.page-header h1 {
+  margin: 9px 0 8px;
+  color: #152b2a;
+  font-size: clamp(32px, 5vw, 44px);
+  font-weight: 700;
+  letter-spacing: -1.6px;
+  line-height: 1.15;
+}
+
+.page-description,
+.panel-heading p {
+  color: #6d7d7a;
+  font-size: 15px;
+}
+
+.directory-panel {
+  overflow: hidden;
+  border: 1px solid #e4ece9;
+  border-radius: 16px;
+  background: #fff;
+  box-shadow: 0 16px 42px rgb(24 60 54 / 7%);
+}
+
+.panel-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 24px 28px;
+  border-bottom: 1px solid #edf1ef;
+}
+
+.panel-heading h2 {
+  margin: 0 0 4px;
+  color: #193331;
+  font-size: 19px;
+  font-weight: 700;
+}
+
+.panel-heading p {
+  font-size: 13px;
+}
+
+.employee-count {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  padding: 8px 12px;
+  border: 1px solid #dcece7;
+  border-radius: 999px;
+  color: #286d62;
+  background: #f2faf7;
+  font-size: 12px;
+  font-weight: 650;
+  white-space: nowrap;
+}
+
+.count-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #35a083;
+}
+
+.table-scroll {
+  overflow-x: auto;
+}
+
+.employee-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.employee-table th {
+  padding: 14px 28px;
+  color: #788985;
+  background: #f8faf9;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.8px;
+  text-transform: uppercase;
+}
+
+.employee-table td {
+  padding: 16px 28px;
+  border-top: 1px solid #edf1ef;
+  color: #465957;
+  font-size: 14px;
+}
+
+.employee-table tbody tr {
+  transition: background-color 140ms ease;
+}
+
+.employee-table tbody tr:hover {
+  background: #f8fbfa;
+}
+
+.employee-cell {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+}
+
+.avatar {
+  display: grid;
+  flex: 0 0 38px;
+  width: 38px;
+  height: 38px;
+  place-items: center;
+  border-radius: 12px;
+  color: #286d62;
+  background: #e7f3ef;
+  font-size: 12px;
+  font-weight: 750;
+}
+
+.employee-name {
+  color: #223b38;
+  font-weight: 650;
+}
+
+.department-pill {
+  display: inline-block;
+  padding: 6px 10px;
+  border: 1px solid #e3ebe8;
+  border-radius: 7px;
+  color: #536763;
+  background: #f8faf9;
+  font-size: 12px;
+  font-weight: 550;
+}
+
+.employee-id {
+  color: #82908d !important;
+  font-family: var(--mono);
+  font-size: 12px !important;
+}
+
+.message-state {
+  padding: 42px 24px;
+  color: #71817e;
+  text-align: center;
+  font-size: 14px;
+}
+
+.error-state {
+  color: #a53d3d;
+}
+
+.page-footer {
+  padding-top: 22px;
+  color: #97a39f;
+  font-size: 12px;
+}
+
+@media (max-width: 640px) {
+  .directory-shell {
+    width: min(100% - 32px, 1040px);
+    padding-top: 34px;
+  }
+
+  .brand-mark {
+    margin-bottom: 24px;
+  }
+
+  .panel-heading {
+    align-items: flex-start;
+    padding: 20px;
+  }
+
+  .employee-table thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+  }
+
+  .employee-table,
+  .employee-table tbody,
+  .employee-table tr,
+  .employee-table td {
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  .employee-table tr {
+    padding: 6px 0;
+    border-top: 1px solid #edf1ef;
+  }
+
+  .employee-table td {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 9px 20px;
+    border: 0;
+    text-align: right;
+  }
+
+  .employee-table td::before {
+    content: attr(data-label);
+    color: #879590;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    text-align: left;
+    text-transform: uppercase;
+  }
+
+  .employee-table td:first-child {
+    justify-content: flex-start;
+  }
+
+  .employee-table td:first-child::before {
+    display: none;
+  }
+}
