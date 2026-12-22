@@ -1,16 +1,36 @@
-# React + Vite
+# Employee Directory UI
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+The React frontend for the ASP.NET Core Employee Directory application. It retrieves employees from the API and presents them in a responsive, accessible table.
 
-Currently, two official plugins are available:
+## Requirements
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Node.js 20 or later
+- npm
+- The ASP.NET Core API running at `http://localhost:5111`
 
-## React Compiler
+## Development
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+```powershell
+npm install
+npm run dev
+```
 
-## Expanding the ESLint configuration
+Open `http://localhost:5173`.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Vite proxies `/api` requests to `http://localhost:5111`, so the frontend can call `/api/Employee` without a hard-coded API origin.
+
+## Scripts
+
+| Command | Description |
+| --- | --- |
+| `npm run dev` | Start the Vite development server |
+| `npm run build` | Create a production build |
+| `npm run lint` | Run ESLint |
+| `npm run preview` | Preview the production build locally |
+
+## Main Files
+
+- `src/App.jsx` - Employee directory component and API request
+- `src/App.css` - Directory layout and responsive styles
+- `src/index.css` - Global styles
+- `vite.config.js` - React plugin and API proxy configuration
